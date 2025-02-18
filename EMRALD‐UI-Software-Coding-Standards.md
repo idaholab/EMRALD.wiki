@@ -1,4 +1,4 @@
-# EMRALD UI Software Coding Standards
+## Coding Standards
 
 ### Component Structure
 
