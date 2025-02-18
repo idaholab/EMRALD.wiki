@@ -38,3 +38,6 @@
 * Use Material-UI components wherever possible to maintain a consistent look and feel.
 * Leverage Material-UI's theme customization to adhere to the design system.
 * Avoid inline styles; prefer using Material-UI's styling solutions (View the link in the Style section above).
+
+### Commentary Standards
+* Inline comments and documentation will be used to explain complex logic and algorithms within the code.
