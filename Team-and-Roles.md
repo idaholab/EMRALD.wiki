@@ -13,7 +13,7 @@
 * Daniel Nevius - @nmde\
 * Jared Nielson - @JaredNielson33
 
-## Master developers (Can submit and accept stable pull requests and requirements changes)
+## Master developers / Change Control Board (Can submit and accept stable pull requests and requirements changes)
 * Steven Prescott - @pressr-inl\
 * Daniel Nevius - @nmde\
 * Jared Nielson - @JaredNielson33
